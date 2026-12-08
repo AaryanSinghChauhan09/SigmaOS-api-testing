@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-api-testing: API testing model.
 //!
 //! Real implementation: tests, assertions, validation.

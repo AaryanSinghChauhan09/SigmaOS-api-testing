@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-api-testing — CLI over the ApiTesting entity store.
 //!
 //! Commands per entity (test (Test), assertion (Assertion)):
