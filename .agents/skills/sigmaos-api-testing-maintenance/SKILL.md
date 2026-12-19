@@ -1,6 +1,6 @@
 ---
 name: sigmaos-api-testing-maintenance
-description: Maintain SigmaOS-api-testing (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-api-testing (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-api-testing Maintenance & Parity Skill
