@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** API testing model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-api-testing` · Version `0.1.0` · Kind `testing` · Category `Testing`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
