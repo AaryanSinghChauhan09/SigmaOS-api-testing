@@ -4,7 +4,7 @@ API testing model.
 
 ## Overview
 
-`SigmaOS-api-testing` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-api-testing` — API testing model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
