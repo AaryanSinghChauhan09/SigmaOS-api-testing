@@ -1,6 +1,6 @@
 # SigmaOS-api-testing Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+API testing model
 
 ## Component contract
 
