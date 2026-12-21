@@ -7,7 +7,7 @@ description = "API testing model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-api-testing"]
 depends_on = []
 
 [maturity]
