@@ -4,7 +4,7 @@ API testing model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-api-testing`
 - **Maturity:** Implemented
 - **Language:** rust
 
